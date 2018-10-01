@@ -6,7 +6,7 @@ Processing fue, en sus inicios, fuertemente influenciado por [Design By Numbers]
 
 Hoy podemos decir que Processing es un proyecto colaborativo, un lenguaje de programación (basado en Java) y un entorno de desarrollo integrado (IDE), que puede servir a programadores para introducirse en la creación gráfica, y a creadores gráficos para introducirse en la programación.
 
-En párrafo anterior, entre paréntesis, se indicó que Processing se basa en Java. Esto implica basarse en un lenguaje creado el siglo pasado, que usa el paradigma de la programación orientada a objetos, como C y C++, y que permite la ejecución segura de un mismo programa en múltiples sistemas operativos. 
+En párrafo anterior, entre paréntesis, se indicó que Processing se basa en Java. Esto implica basarse en un lenguaje creado el siglo pasado, que usa el paradigma de la programación orientada a objetos, como [C++](https://es.wikipedia.org/wiki/C%2B%2B), y que permite la ejecución segura de un mismo programa en múltiples sistemas operativos. 
 
 Con Java se pueden desarrollar pequeños programas que pueden ser descargados y ejecutados por un navegador web. Esta ejecución dependerá de una máquina virtual de Java (JVM) que los navegadores tienen configuradas como extensión en un contexto de seguridad restringido; si tienen buena memoria, podrían recordar  unas "tazas de café" solicitando permiso para la ejecución de programas.
 
