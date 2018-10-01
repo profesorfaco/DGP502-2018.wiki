@@ -9,3 +9,11 @@ Hoy podemos decir que Processing es un proyecto colaborativo, un lenguaje de pro
 En párrafo anterior, entre paréntesis, se indicó que Processing se basa en Java. Esto implica basarse en un lenguaje creado el siglo pasado, que usa el paradigma de la programación orientada a objetos, como C y C++, y que permite la ejecución segura de un mismo programa en múltiples sistemas operativos. 
 
 Con Java se pueden desarrollar pequeños programas que pueden ser descargados y ejecutados por un navegador web. Esta ejecución dependerá de una máquina virtual de Java (JVM) que los navegadores tienen configuradas como extensión en un contexto de seguridad restringido; si tienen buena memoria, podrían recordar  unas "tazas de café" solicitando permiso para la ejecución de programas.
+
+### Recursos
+
+Programación en Java: [Variables y Tipos](https://users.dcc.uchile.cl/~lmateu/Java/Apuntes/tiposprim.htm)
+
+Language Reference (API): [Processing 3+](https://processing.org/reference/)
+
+Learning Processing 2nd Edition: [RELATED RESOURCES](http://learningprocessing.com/resources/)
